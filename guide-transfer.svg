@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450">
+<rect width="1200" height="450" rx="32" fill="#f3f7fc"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+<text x="600" y="65" font-size="34" font-weight="700" fill="#172d48">بعد الاتصال: أرسل واستقبل بسهولة</text>
+<rect x="815" y="110" width="340" height="260" rx="24" fill="white"/><rect x="430" y="110" width="340" height="260" rx="24" fill="white"/><rect x="45" y="110" width="340" height="260" rx="24" fill="white"/>
+<path d="M950 153h49l24 24v73h-73z" fill="#eaf2ff" stroke="#2366d1" stroke-width="4"/><path d="M999 153v24h24" fill="none" stroke="#2366d1" stroke-width="4"/>
+<circle cx="600" cy="200" r="47" fill="#e3f6ee"/><path d="m575 200 18 18 34-37" fill="none" stroke="#16835c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="215" cy="200" r="47" fill="#fff1e5"/><path d="M215 163v37m-22-27a34 34 0 1 0 44 0" fill="none" stroke="#a65c1c" stroke-width="7" stroke-linecap="round"/>
+<g fill="#172d48" font-size="25" font-weight="700"><text x="985" y="294">١ · اختار الملفات وأرسل</text><text x="600" y="294">٢ · المستقبِل يوافق</text><text x="215" y="294">٣ · إنهاء الاتصال</text></g>
+<g fill="#536782" font-size="18"><text x="985" y="335">من الهاتف أو من اللابتوب</text><text x="600" y="335">راجع الطلب قبل قبول الملفات</text><text x="215" y="335">اضغطه لما تخلص كل عمليات النقل</text></g>
+<text x="600" y="414" font-size="20" fill="#536782">الاتصال يظل مفتوحًا بعد كل نقل، عشان تقدر تبعت ملفات تانية</text>
+</g></svg>
